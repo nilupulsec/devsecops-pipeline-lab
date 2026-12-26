@@ -64,19 +64,20 @@ This application must not be deployed to an internet-accessible production envir
 - Strengthen secret management.
 - Document vulnerability remediation and validation.
 
+
 ## Attribution
 
-The underlying Goof application originates from Snyk:
+The underlying Goof application originates from [Snyk's Node.js Goof project](https://github.com/snyk-labs/nodejs-goof).
 
-https://github.com/snyk-labs/nodejs-goof
+My individual contributions primarily consist of Jenkins pipeline implementation, SonarCloud integration and DevSecOps configuration.
 
-My contributions primarily consist of Jenkins pipeline implementation and SonarCloud configuration.
+The original Apache 2.0 [license](LICENSE) is retained.
 
-The original Apache 2.0 license is retained.
+The original application documentation is preserved in [UPSTREAM_README.md](UPSTREAM_README.md).
 
-Original academic repository:
+This academic project was originally developed in September 2025 and migrated to this professional portfolio in December 2026, preserving the original Git commit history.
 
-https://github.com/nilupul990/8.2CDevSecOps
+[Original academic repository](https://github.com/nilupul990/8.2CDevSecOps)
 
 ## Author
 
